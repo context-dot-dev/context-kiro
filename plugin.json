@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "context-dev",
+  "version": "1.0.0",
+  "description": "Search live sources, read and monitor sites, extract structured data, and find company and brand information with Context.dev.",
+  "author": {
+    "name": "Context.dev",
+    "email": "hello@context.dev",
+    "url": "https://context.dev"
+  },
+  "homepage": "https://docs.context.dev/integrations/kiro",
+  "repository": "https://github.com/context-dot-dev/context-kiro",
+  "license": "MIT",
+  "keywords": [
+    "context.dev", "context-dev", "web search", "web research", "scrape",
+    "web scraping", "crawl website", "site map", "extract web data",
+    "brand colors", "company logo", "people enrichment", "monitor website",
+    "webhook delivery", "browser profile", "batch scraping"
+  ]
+}
