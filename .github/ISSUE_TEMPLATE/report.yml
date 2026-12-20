@@ -1,0 +1,35 @@
+name: Report a problem
+description: Help us reproduce an installation, activation or tool issue.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove API keys, personal details, private URLs and account data before posting.
+        For a security issue, use the private contact in SECURITY.md.
+  - type: input
+    id: client
+    attributes:
+      label: Kiro client, version and operating system
+      placeholder: Kiro CLI 3.13.0 on macOS
+    validations:
+      required: true
+  - type: dropdown
+    id: profile
+    attributes:
+      label: Connection
+      options:
+        - API key
+        - API key read-only
+        - OAuth
+        - OAuth read-only
+        - Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Shortest example that reproduces it
+      description: Include the tool name, a prompt using public data, and the expected and actual results.
+      placeholder: Ask Context.dev for the title of https://example.org/ using scrape.
+    validations:
+      required: true
