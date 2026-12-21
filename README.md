@@ -11,6 +11,7 @@
   <a href="#toolbox">18 tools</a> ·
   <a href="#access">Access</a> ·
   <a href="#troubleshooting">Troubleshooting</a> ·
+  <a href="#privacy-and-support">Privacy &amp; support</a> ·
   <a href="https://docs.context.dev">Docs</a>
 </p>
 
@@ -114,5 +115,11 @@ Run `node scripts/doctor.mjs` from the source checkout to check local configurat
 | Usage exceeded | Check the dashboard before retrying. Keep the request ID for support. |
 
 Remove the Power from the IDE panel or run `kiro-cli powers uninstall context-dev`.
+
+## Privacy and support
+
+Read the [Context.dev Privacy Policy](https://www.context.dev/privacy) to learn how Context.dev handles MCP requests.
+
+For help with this Power, email [hi@context.dev](mailto:hi@context.dev) or [contact support](https://www.context.dev/contact). Include your Kiro version and a redacted example. Leave out API keys, cookies and private page contents.
 
 [Developer checks](CONTRIBUTING.md) · [Kiro integration](https://docs.context.dev/integrations/kiro) · [MIT license](LICENSE)
